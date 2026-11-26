@@ -1,0 +1,31 @@
+{
+  "Name": "BUNPC/2025-SCOS: FNIRS BIDS Dataset",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Howard, Alexander"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/ZENODO.15881287",
+    "https://doi.org/10.1038/s42003-025-08915-x"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "f39c2bb7ec",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a NEMAR BIDS release"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.5281/ZENODO.15881287"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s42003-025-08915-x).",
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "The experimental procedure and protocols were approved and carried out in accordance with the regulations of the Institutional Review Board of Boston University. (oa_publisher_html:10.1038/s42003-025-08915-x)"
+  ]
+}

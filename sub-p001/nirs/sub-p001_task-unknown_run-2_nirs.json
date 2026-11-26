@@ -1,0 +1,10 @@
+{
+  "TaskName": "unknown",
+  "SamplingFrequency": 14.2857,
+  "NIRSChannelCount": 0,
+  "NIRSSourceOptodeCount": 7,
+  "NIRSDetectorOptodeCount": 17,
+  "RecordingDuration": 40.04,
+  "RecordingType": "continuous",
+  "MiscChannelCount": 306
+}
