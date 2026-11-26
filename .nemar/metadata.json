@@ -1,0 +1,75 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Howard, Alexander": {
+      "orcid": "0009-0001-5943-0967",
+      "affiliations": [
+        {
+          "name": "Boston University",
+          "identifier": "https://ror.org/05qwgg493",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/ZENODO.15881287",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s42003-025-08915-x",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000994",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000994",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "BUNPC/2025-SCOS: FNIRS BIDS Dataset",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "9.94 MB (5 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "BIDS-NIRS conversion of a public fNIRS/speckle contrast optical spectroscopy release accompanying a study mapping human cerebral blood flow with high-density, multi-channel speckle contrast optical spectroscopy. The copy contains 4 SNIRF recordings from 3 subjects, acquired at 690 and 830 nm with continuous-wave intensity data and stimulus events. Data were converted from the original Zenodo release without filtering or resampling.",
+  "methods_description": "Continuous-wave fNIRS recordings at wavelengths of 690 and 830 nm, stored as SNIRF files with 2D optode layouts and stimulus events. Conversion to BIDS copied SNIRF objects unchanged, with only metadata tags rewritten for anonymization. The source study recruited adults aged 20 to 60 years without neurological disorders.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "speckle contrast optical spectroscopy"
+    },
+    {
+      "term": "cerebral blood flow"
+    },
+    {
+      "term": "SNIRF"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    }
+  ],
+  "source_hash": "609a89fac8938c5ef20bb91ad47514224352f15c64e7d180d189d4a0a8325f58"
+}
