@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "BUNPC/2025-SCOS: FNIRS BIDS Dataset",
+  "description": "A BIDS-NIRS conversion of a public fNIRS release accompanying a study of human cerebral blood flow measured with high-density, multi-channel speckle contrast optical spectroscopy (SCOS). The release contains SNIRF continuous-wave recordings at 690 and 830 nm from 3 subjects (4 recordings), with stimulus events and 2D optode layouts. It was converted from the original Zenodo deposit for NEMAR.",
+  "methods_description": "Continuous-wave fNIRS recordings at 690 and 830 nm were stored in SNIRF format and converted to BIDS-NIRS without filtering, resampling, or rescaling. Stimulus events were extracted from the SNIRF stim groups into events.tsv. The source study recruited adults aged 20 to 60 years with no prior neurological diagnosis.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Howard, Alexander": {
       "orcid": "0009-0001-5943-0967",
@@ -13,6 +18,26 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "speckle contrast optical spectroscopy"
+    },
+    {
+      "term": "cerebral blood flow"
+    },
+    {
+      "term": "SNIRF"
+    },
+    {
+      "term": "BIDS-NIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/ZENODO.15881287",
@@ -35,14 +60,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "BUNPC/2025-SCOS: FNIRS BIDS Dataset",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "9.94 MB (5 files)"
   ],
@@ -52,24 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "BIDS-NIRS conversion of a public fNIRS/speckle contrast optical spectroscopy release accompanying a study mapping human cerebral blood flow with high-density, multi-channel speckle contrast optical spectroscopy. The copy contains 4 SNIRF recordings from 3 subjects, acquired at 690 and 830 nm with continuous-wave intensity data and stimulus events. Data were converted from the original Zenodo release without filtering or resampling.",
-  "methods_description": "Continuous-wave fNIRS recordings at wavelengths of 690 and 830 nm, stored as SNIRF files with 2D optode layouts and stimulus events. Conversion to BIDS copied SNIRF objects unchanged, with only metadata tags rewritten for anonymization. The source study recruited adults aged 20 to 60 years without neurological disorders.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "speckle contrast optical spectroscopy"
-    },
-    {
-      "term": "cerebral blood flow"
-    },
-    {
-      "term": "SNIRF"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    }
-  ],
-  "source_hash": "609a89fac8938c5ef20bb91ad47514224352f15c64e7d180d189d4a0a8325f58"
+  "source_hash": "588b431bba819461e812a499ad31069fa222e3b92e53b3bee1d9dac03d1db4fa"
 }
