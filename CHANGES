@@ -1,2 +1,6 @@
+1.0.1 2026-11-29
+  - SNIRF metadata scrubbed in 4 BIDS recording(s): MeasurementDate set to 1 January of the recording year (4 tag(s) over tree and archives). Signal data unchanged.
+  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+
 1.0.0 2026-11-26
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
