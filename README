@@ -1,4 +1,4 @@
-# BUNPC/2025-SCOS (fNIRS)
+# BUNPC/2025-SCOS: High-Density Multi-Channel SCOS fNIRS Dataset
 
 NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
@@ -9,7 +9,7 @@ Communications Biology 2025 - Mapping human cerebral blood flow with high-densit
 
 ## Citation and contact
 
-Howard, Alexander. "BUNPC/2025-SCOS (fNIRS)". https://doi.org/10.5281/ZENODO.15881287. This deposit is a signal-identical BIDS conversion of that release.
+Howard, Alexander. "BUNPC/2025-SCOS: High-Density Multi-Channel SCOS fNIRS Dataset". https://doi.org/10.5281/ZENODO.15881287. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
@@ -21,9 +21,9 @@ Howard, Alexander. "BUNPC/2025-SCOS (fNIRS)". https://doi.org/10.5281/ZENODO.158
 - Associated paper: doi:10.1038/s42003-025-08915-x (Mapping human cerebral blood flow with high-density, multi-channel speckle contrast optical spectroscopy) [paper link (confirmed, reverse)]
 
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0, matching the CC-BY-4.0 license declared on Zenodo record 10.5281/zenodo.15881287.
 - Ethics approvals recorded in dataset_description.json: The experimental procedure and protocols were approved and carried out in accordance with the regulations of the Institutional Review Board of Boston University. (oa_publisher_html:10.1038/s42003-025-08915-x).
 
 
@@ -43,9 +43,11 @@ Howard, Alexander. "BUNPC/2025-SCOS (fNIRS)". https://doi.org/10.5281/ZENODO.158
 
 ## Participants
 
-- participants.tsv lists the 3 converted subjects. The release has no per-subject demographic table, so only participant_id is given.
-- Paper text on participants (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "Of the 19 participants, four showed motion artifacts in intensity time courses in more than half the blocks, leaving 15 participants’ data for subsequent analys"
-- Paper text on age range (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "19 participants within aged 20 to 60 years, with no prior diagnosis or treatment of neurological disorders were recruited for this study."
+- `participants.tsv` lists the 3 converted subjects (`sub-p001`, `sub-p002`, `sub-p003`) included in Zenodo record `10.5281/zenodo.15881287`. The release has no per-subject demographic table, so only `participant_id` is given.
+
+## Accompanying paper context
+
+- The accompanying paper (`doi:10.1038/s42003-025-08915-x`) describes a larger full study cohort (adults aged 20 to 60 years with no prior neurological diagnosis) than the 3-subject sample deposited in this Zenodo code-and-data release.
 
 ## Conversion
 
