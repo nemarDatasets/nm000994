@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "BUNPC/2025-SCOS: FNIRS BIDS Dataset",
-  "description": "A BIDS-NIRS conversion of a public fNIRS release accompanying a study of human cerebral blood flow measured with high-density, multi-channel speckle contrast optical spectroscopy (SCOS). The release contains SNIRF continuous-wave recordings at 690 and 830 nm from 3 subjects, with stimulus events and 2D optode layouts. It is distributed as a NEMAR BIDS release of the original Zenodo deposit.",
-  "methods_description": "Continuous-wave fNIRS recordings at 690 and 830 nm stored as SNIRF files, with block-design stimulus events. The source study recruited 19 adults aged 20 to 60 years with no neurological diagnoses. SNIRF signals were copied unchanged and only metadata tags were rewritten during BIDS conversion.",
+  "title": "BUNPC/2025-SCOS (fNIRS)",
+  "description": "A BIDS-NIRS conversion (SNIRF) of a public fNIRS release accompanying a study on mapping human cerebral blood flow with high-density, multi-channel speckle contrast optical spectroscopy (SCOS). This copy contains 4 recordings from 3 participants, with continuous-wave intensity data at 690 and 830 nm sampled at about 14.3 Hz, plus stimulus events. The conversion leaves signals unchanged and de-identifies metadata.",
+  "methods_description": "Continuous-wave fNIRS recordings at 690 and 830 nm were converted from the original Zenodo release to SNIRF/BIDS-NIRS without filtering, resampling or rescaling. Optode positions are 2D layouts, and stimulus events were extracted per run. The source study was approved by the Boston University Institutional Review Board.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -71,5 +71,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "588b431bba819461e812a499ad31069fa222e3b92e53b3bee1d9dac03d1db4fa"
+  "source_hash": "08f619837f91ae1b807c3624c65c865544a108b0c9a4d1be1518b2bf0e2ec255"
 }
