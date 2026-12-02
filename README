@@ -6,6 +6,11 @@ NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 
 Communications Biology 2025 - Mapping human cerebral blood flow with high-density, multi-channel speckle contrast optical
 
+
+## Citation and contact
+
+Howard, Alexander. "BUNPC/2025-SCOS (fNIRS)". https://doi.org/10.5281/ZENODO.15881287. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: zenodo (zenodo:15881287)
@@ -14,6 +19,17 @@ Communications Biology 2025 - Mapping human cerebral blood flow with high-densit
 - Publication year: 2025
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 - Associated paper: doi:10.1038/s42003-025-08915-x (Mapping human cerebral blood flow with high-density, multi-channel speckle contrast optical spectroscopy) [paper link (confirmed, reverse)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The experimental procedure and protocols were approved and carried out in accordance with the regulations of the Institutional Review Board of Boston University. (oa_publisher_html:10.1038/s42003-025-08915-x).
+
+
+## At a glance
+
+- 3 participant(s); 4 SNIRF recording(s); task(s): unknown; sampling 14.2857 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
