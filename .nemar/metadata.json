@@ -1,8 +1,8 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "BUNPC/2025-SCOS (fNIRS)",
-  "description": "A BIDS-NIRS conversion (SNIRF) of a public fNIRS release accompanying a study on mapping human cerebral blood flow with high-density, multi-channel speckle contrast optical spectroscopy (SCOS). This copy contains 4 recordings from 3 participants, with continuous-wave intensity data at 690 and 830 nm sampled at about 14.3 Hz, plus stimulus events. The conversion leaves signals unchanged and de-identifies metadata.",
+  "title": "BUNPC/2025-SCOS: High-Density Multi-Channel SCOS fNIRS Dataset",
+  "description": "A BIDS-NIRS conversion of a public high-density, multi-channel speckle contrast optical spectroscopy (SCOS) fNIRS release. It contains 4 SNIRF recordings from 3 participants, acquired at two wavelengths (690 and 830 nm) at about 14.3 Hz, with event markers. The data accompany a study mapping human cerebral blood flow.",
   "methods_description": "Continuous-wave fNIRS recordings at 690 and 830 nm were converted from the original Zenodo release to SNIRF/BIDS-NIRS without filtering, resampling or rescaling. Optode positions are 2D layouts, and stimulus events were extracted per run. The source study was approved by the Boston University Institutional Review Board.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
@@ -32,7 +32,7 @@
       "term": "SNIRF"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "high-density"
     }
   ],
   "related_identifiers": [
@@ -71,5 +71,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "08f619837f91ae1b807c3624c65c865544a108b0c9a4d1be1518b2bf0e2ec255"
+  "source_hash": "e05e06707d3266d82b964330b4a41c18d60dd71bef8207642c62eab2ae8ea4fb"
 }
