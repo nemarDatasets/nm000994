@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "BUNPC/2025-SCOS: High-Density Multi-Channel SCOS fNIRS Dataset",
+  "title": "BUNPC/2025-SCOS (Howard et al., 2025)",
   "description": "A BIDS-NIRS conversion of a public high-density, multi-channel speckle contrast optical spectroscopy (SCOS) fNIRS release. It contains 4 SNIRF recordings from 3 participants, acquired at two wavelengths (690 and 830 nm) at about 14.3 Hz. The data support mapping of human cerebral blood flow as described in the associated Communications Biology paper.",
   "methods_description": "Continuous-wave fNIRS recordings at 690 and 830 nm were converted from the original Zenodo release to SNIRF/BIDS-NIRS without filtering, resampling or rescaling. Optode positions are 2D layouts, and stimulus events were extracted per run. The source study was approved by the Boston University Institutional Review Board.",
   "license": "CC-BY-4.0",

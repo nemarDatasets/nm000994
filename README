@@ -1,4 +1,4 @@
-# BUNPC/2025-SCOS: High-Density Multi-Channel SCOS fNIRS Dataset
+# BUNPC/2025-SCOS (Howard et al., 2025)
 
 NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
