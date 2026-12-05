@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BUNPC/2025-SCOS (Howard et al., 2025)",
-  "description": "A BIDS-NIRS conversion of a public high-density, multi-channel speckle contrast optical spectroscopy (SCOS) fNIRS release. It contains 4 SNIRF recordings from 3 participants, acquired at two wavelengths (690 and 830 nm) at about 14.3 Hz. The data support mapping of human cerebral blood flow as described in the associated Communications Biology paper.",
-  "methods_description": "Continuous-wave fNIRS recordings at 690 and 830 nm were converted from the original Zenodo release to SNIRF/BIDS-NIRS without filtering, resampling or rescaling. Optode positions are 2D layouts, and stimulus events were extracted per run. The source study was approved by the Boston University Institutional Review Board.",
+  "description": "A BIDS-NIRS conversion of a public Zenodo release of high-density, multi-channel speckle contrast optical spectroscopy (SCOS) data for mapping human cerebral blood flow. The deposit contains 4 SNIRF recordings from 3 participants, acquired at 690 and 830 nm, and the signals are identical to the source release. It accompanies a Communications Biology paper on SCOS-based cerebral blood flow mapping.",
+  "methods_description": "Continuous-wave fNIRS/SCOS recordings were acquired at wavelengths of 690 and 830 nm with a sampling rate of about 14.29 Hz. The original SNIRF files were converted to BIDS-NIRS without filtering, resampling or rescaling. Optode positions are a 2D layout only. Stimulus events are stored in per-run events.tsv files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,7 +35,7 @@
       "term": "SNIRF"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "high-density optical imaging"
     }
   ],
   "related_identifiers": [
@@ -74,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "8debcfbca3626cd87fd7b30d71732595be1be45f696119793bb25e6298282a45"
+  "source_hash": "a2778ae47ebb14df4a3640417bb7b71b199d991405965d43d5d9cc4c0718ebc4"
 }
