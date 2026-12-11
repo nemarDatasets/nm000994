@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "BUNPC/2025-SCOS (Howard et al., 2025)",
-  "description": "A BIDS-NIRS (SNIRF) conversion of a public Zenodo release (10.5281/zenodo.15881287, creator listed in the repository metadata: Howard, Alexander) of high-density, multi-channel speckle contrast optical spectroscopy (SCOS) data for mapping human cerebral blood flow. The converted sample is a 3-subject subset of the larger cohort described in the accompanying paper, and contains 4 recordings from those 3 participants, acquired at 690 and 830 nm with a sampling rate of about 14.3 Hz, and includes stimulus events. The accompanying Communications Biology paper (Kim et al., 2025) describes the SCOS approach; its authors are not necessarily the creators of the Zenodo deposit.",
-  "methods_description": "Continuous-wave fNIRS/SCOS recordings were acquired at wavelengths of 690 and 830 nm with a sampling rate of about 14.29 Hz. The original SNIRF files were converted to BIDS-NIRS without filtering, resampling or rescaling. Optode positions are a 2D layout only. Stimulus events are stored in per-run events.tsv files.",
+  "description": "High-density, multi-channel speckle contrast optical spectroscopy (SCOS) fNIRS recordings from three participants, converted to BIDS-NIRS (SNIRF) from a public Zenodo release. The data support mapping of human cerebral blood flow with SCOS and accompany a Communications Biology study. Recordings include raw continuous-wave intensity at 690 and 830 nm sampled at about 14.3 Hz.",
+  "methods_description": "fNIRS/SCOS recordings were acquired at 690 and 830 nm with a sampling rate of about 14.29 Hz, stored as SNIRF files with raw CW intensity. Optode positions are given as a 2D layout. The source SNIRF files were copied to BIDS-NIRS without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,13 +32,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D002560"
     },
     {
+      "term": "diffuse optics"
+    },
+    {
       "term": "SNIRF"
     },
     {
-      "term": "high-density optical imaging"
-    },
-    {
-      "term": "cerebral blood flow"
+      "term": "high-density imaging"
     }
   ],
   "related_identifiers": [
@@ -77,5 +77,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "32ea5148c7a01d65666aa41222a50d6edd8a206c8236f285f69caea109d2d941"
+  "source_hash": "fac9335c4b84100529eebc438592412f65b6108561fe8a58ebe6aea45e4122ff"
 }
