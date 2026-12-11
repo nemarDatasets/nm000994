@@ -1,6 +1,8 @@
 # BUNPC/2025-SCOS (Howard et al., 2025)
 
-NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+## What this dataset is
+
+High-density multi-channel speckle contrast optical spectroscopy (SCOS) functional near-infrared spectroscopy (fNIRS) recordings from 3 participants (4 SNIRF files, 0.133 h) from the Zenodo release `BUNPC/2025-SCOS`. NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 
@@ -9,7 +11,7 @@ Communications Biology 2025 - Mapping human cerebral blood flow with high-densit
 
 ## Citation and contact
 
-Howard, Alexander. "BUNPC/2025-SCOS: High-Density Multi-Channel SCOS fNIRS Dataset". https://doi.org/10.5281/ZENODO.15881287. This deposit is a signal-identical BIDS conversion of that release.
+Howard, Alexander. "BUNPC/2025-SCOS: High-Density Multi-Channel SCOS fNIRS Dataset". https://doi.org/10.5281/ZENODO.15881287.
 
 ## Source
 
@@ -29,7 +31,7 @@ Howard, Alexander. "BUNPC/2025-SCOS: High-Density Multi-Channel SCOS fNIRS Datas
 
 ## At a glance
 
-- 3 participant(s); 4 SNIRF recording(s); task(s): unknown; sampling 14.2857 Hz (conversion is signal-identical; details in Conversion below).
+- 3 participant(s); 4 SNIRF recording(s); task(s): unknown; sampling 14.2857 Hz.
 
 ## Contents of this copy
 
