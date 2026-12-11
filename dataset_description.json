@@ -20,13 +20,13 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.5281/zenodo.15881287",
       "URL": "https://doi.org/10.5281/ZENODO.15881287",
+      "DOI": "10.5281/zenodo.15881287",
       "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s42003-025-08915-x).",
-  "Version": "1.0.7",
+  "Version": "1.0.1",
   "EthicsApprovals": [
     "The experimental procedure and protocols were approved and carried out in accordance with the regulations of the Institutional Review Board of Boston University. (oa_publisher_html:10.1038/s42003-025-08915-x)"
   ]

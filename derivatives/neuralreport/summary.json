@@ -1,0 +1,8 @@
+{
+  "qc_passed": true,
+  "dataset_title": "BUNPC/2025-SCOS (Howard et al., 2025)",
+  "modality": "nirs",
+  "n_subjects": 3,
+  "n_recordings": 4,
+  "recording_hours": 0.133097
+}
