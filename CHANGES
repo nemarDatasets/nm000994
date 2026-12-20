@@ -1,2 +1,6 @@
-1.0.1 2026-12-11
+1.0.2	2026-12-20
+  - Added official NEMAR CC-BY-4.0 LICENSE file.
+  - Stated per-recording channel counts (306 and 100 channels) and 14.29 Hz rounded sampling rate in README, added File organization section covering code/summary.json and derivatives/neuralreport/, and removed internal converter tags from README and EthicsApprovals.
+
+1.0.1	2026-12-11
   - Curated BIDS release with scrubbed recording headers, regular-Git NeuralReport QC, and verified SourceDatasets/EthicsApprovals.

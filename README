@@ -11,7 +11,7 @@ Communications Biology 2025 - Mapping human cerebral blood flow with high-densit
 
 ## Citation and contact
 
-Howard, Alexander. "BUNPC/2025-SCOS: High-Density Multi-Channel SCOS fNIRS Dataset". https://doi.org/10.5281/ZENODO.15881287.
+Howard, Alexander. "BUNPC/2025-SCOS (Howard et al., 2025)". https://doi.org/10.5281/ZENODO.15881287.
 
 ## Source
 
@@ -20,18 +20,18 @@ Howard, Alexander. "BUNPC/2025-SCOS: High-Density Multi-Channel SCOS fNIRS Datas
 - Creators (repository metadata): Howard, Alexander
 - Publication year: 2025
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Associated paper: doi:10.1038/s42003-025-08915-x (Mapping human cerebral blood flow with high-density, multi-channel speckle contrast optical spectroscopy) [paper link (confirmed, reverse)]
+- Associated paper: doi:10.1038/s42003-025-08915-x (Mapping human cerebral blood flow with high-density, multi-channel speckle contrast optical spectroscopy)
 
 
 ## Licence and ethics status (2026-12-02)
 
 - Licence recorded for this deposit: CC-BY-4.0, matching the CC-BY-4.0 license declared on Zenodo record 10.5281/zenodo.15881287.
-- Ethics approvals recorded in dataset_description.json: The experimental procedure and protocols were approved and carried out in accordance with the regulations of the Institutional Review Board of Boston University. (oa_publisher_html:10.1038/s42003-025-08915-x).
+- Ethics approvals recorded in dataset_description.json: The experimental procedure and protocols were approved and carried out in accordance with the regulations of the Institutional Review Board of Boston University. (doi:10.1038/s42003-025-08915-x).
 
 
 ## At a glance
 
-- 3 participant(s); 4 SNIRF recording(s); task(s): unknown; sampling 14.2857 Hz.
+- 3 participant(s); 4 SNIRF recording(s); task(s): unknown; sampling 14.2857 Hz (14.29 Hz rounded); per-recording channel counts: 306 channels in each of the 2 runs of `sub-p001`, and 100 channels in each single run of `sub-p002` and `sub-p003`.
 
 ## Contents of this copy
 
@@ -71,3 +71,10 @@ Howard, Alexander. "BUNPC/2025-SCOS: High-Density Multi-Channel SCOS fNIRS Datas
 - 4 placeholder stimulus entries (a condition with no trials stored as a single 0) are not events and are not listed.
 - Condition labels found by the census: 1; 2.
 
+
+## File organization
+
+- `dataset_description.json`, `CHANGES`, `LICENSE`, `README`, `participants.tsv`, `participants.json`, `task-unknown_events.json`: BIDS root metadata, official CC-BY-4.0 license text, participant table (`sub-p001` through `sub-p003`), and shared event definitions.
+- `sub-pXXX/nirs/`: Per-subject SNIRF fNIRS recordings (4 `.snirf` files total: 2 runs of 306 channels for `sub-p001`, 1 run of 100 channels each for `sub-p002` and `sub-p003`, all at 14.2857 Hz / 14.29 Hz) with accompanying `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
+- `code/summary.json`: Machine-readable conversion summary produced during BIDS conversion.
+- `derivatives/neuralreport/`: Automated NeuralReport quality-control summary (`README.md`, `dataset_description.json`, `report.html`, `summary.json`) generated during curation, not part of the upstream Zenodo release.
