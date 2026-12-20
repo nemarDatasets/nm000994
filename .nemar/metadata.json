@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BUNPC/2025-SCOS (Howard et al., 2025)",
-  "description": "High-density, multi-channel speckle contrast optical spectroscopy (SCOS) fNIRS recordings from three participants, converted to BIDS-NIRS from a public Zenodo release. The data accompany a study mapping human cerebral blood flow with SCOS. The dataset contains four SNIRF recordings with raw continuous-wave intensity at 690 and 830 nm.",
-  "methods_description": "Recordings were acquired with a high-density multi-channel SCOS/fNIRS system sampled at about 14.29 Hz at wavelengths of 690 and 830 nm. SNIRF files were converted to BIDS-NIRS without filtering, resampling or rescaling, and metadata was reduced to remove identifying acquisition details.",
+  "description": "Speckle contrast optical spectroscopy (SCOS) recordings, with fNIRS-style optical measurements at 690 and 830 nm, from 3 participants (4 SNIRF recordings). The data support mapping of human cerebral blood flow with high-density, multi-channel SCOS. This is a BIDS-NIRS conversion of the public Zenodo release accompanying a Communications Biology paper.",
+  "methods_description": "Continuous-wave recordings were acquired at 14.2857 Hz with 100 or 306 channels per recording, at wavelengths of 690 and 830 nm. Files were converted from SNIRF to BIDS-NIRS without filtering, resampling, or rescaling of the signals.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,10 +20,10 @@
   },
   "keywords": [
     {
-      "term": "fNIRS"
+      "term": "speckle contrast optical spectroscopy"
     },
     {
-      "term": "speckle contrast optical spectroscopy"
+      "term": "fNIRS"
     },
     {
       "term": "Cerebrovascular Circulation",
@@ -69,7 +69,7 @@
     "nirs"
   ],
   "sizes": [
-    "19.90 MB (9 files)"
+    "29.86 MB (13 files)"
   ],
   "formats": [
     ".html",
@@ -79,5 +79,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "25bb4666ef642d73cb2db7b5cc0d14c57d1f43bdf22ada2ca264646193188fa9"
+  "source_hash": "d20d03db6d237724e9161c575f19f901a886da4611a0f34e346580fc80c558e4"
 }
