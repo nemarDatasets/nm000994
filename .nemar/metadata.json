@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BUNPC/2025-SCOS (zenodo:15881287)",
-  "description": "High-density, multi-channel speckle contrast optical spectroscopy (SCOS) and fNIRS recordings from 3 participants (4 SNIRF files, about 0.13 h). The data come from the BUNPC/2025-SCOS Zenodo release, which accompanies a study mapping human cerebral blood flow. They have been converted to BIDS-NIRS format. Recordings contain raw CW intensity and processed SCOS signals at 690 and 830 nm, sampled at 14.29 Hz.",
+  "description": "A BIDS-NIRS conversion of a sample of high-density, multi-channel speckle contrast optical spectroscopy (SCOS) recordings used to map human cerebral blood flow. It contains 4 SNIRF recordings from 3 participants, acquired at about 14.29 Hz at 690 and 830 nm. Both processed SCOS signals and raw continuous-wave intensity are included. The data derive from the Zenodo release BUNPC/2025-SCOS and accompany a Communications Biology paper.",
   "methods_description": "SNIRF recordings sampled at 14.2857 Hz at 690 and 830 nm, with 306 channels in two runs for one participant and 100 channels in single runs for two participants. Files were converted to BIDS-NIRS without filtering, resampling, or rescaling, and the conversion was verified by re-reading the output files and comparing them with the source.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
@@ -32,10 +32,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D002560"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "SNIRF"
     },
     {
-      "term": "SNIRF"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "BIDS-NIRS"
@@ -79,5 +79,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a35736ddb1401b25fb17314f39c05fb13a8cee489832b661f2408159e6afc538"
+  "source_hash": "6ab6a34fc1077dd9e73aab8d76ed3a995ac4c5994f7a6d696a46fb2a2ca56b0c"
 }
