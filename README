@@ -79,4 +79,4 @@ Howard, Alexander. "BUNPC/2025-SCOS". https://doi.org/10.5281/ZENODO.15881287.
 - `code/summary.json`: Machine-readable conversion summary produced during BIDS conversion.
 - `derivatives/neuralreport/`: Automated NeuralReport quality-control summary (`README.md`, `dataset_description.json`, `report.html`, `summary.json`) generated during curation, not part of the upstream Zenodo release.
 
-Note on `DatasetType: derivative`: the converted SNIRF files include processed SCOS/fNIRS signals (SNIRF dataType 99999) alongside raw CW intensity (dataType 1) and auxiliary channels (`MISC`: 612, `NIRSCWAMPLITUDE`: 200 across all 4 runs).
+Note on `DatasetType: derivative`: the converted SNIRF files include processed SCOS/fNIRS signals (SNIRF dataType 99999) alongside raw CW intensity (dataType 1). Channel types (from `*_channels.tsv` and `*_nirs.json`): `sub-p001` has 306 `MISC` channels in each of its 2 runs (612 in total; `NIRSChannelCount` 0, `MiscChannelCount` 306), and `sub-p002` and `sub-p003` have 100 `NIRSCWAMPLITUDE` channels each (200 in total; `NIRSChannelCount` 100).
