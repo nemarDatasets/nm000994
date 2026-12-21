@@ -1,5 +1,6 @@
 1.0.4	2026-12-21
   - Set Name and README H1 to "BUNPC/2025-SCOS (zenodo:15881287)" (>=25 chars using allowed service:key suffix while preserving upstream title).
+  - 2026-12-21: Corrected README optode position class per subject (3-D for sub-p001, 2-D layout for sub-p002 and sub-p003), stated channel types per subject (MISC for sub-p001, NIRSCWAMPLITUDE for sub-p002 and sub-p003) instead of calling them auxiliary, and completed the original description from the Zenodo record.
 
 1.0.3	2026-12-21
   - Set dataset_description.json Name and README H1 to exact upstream Zenodo title "BUNPC/2025-SCOS", removed personal CodeURL from GeneratedBy, set DatasetType to derivative matching processed SNIRF dataType 99999 signals, and documented auxiliary channel types in README.
