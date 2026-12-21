@@ -1,11 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "BUNPC/2025-SCOS (Howard et al., 2025)",
-  "description": "Speckle contrast optical spectroscopy (SCOS) recordings, with fNIRS-style optical measurements at 690 and 830 nm, from 3 participants (4 SNIRF recordings). The data support mapping of human cerebral blood flow with high-density, multi-channel SCOS. This is a BIDS-NIRS conversion of the public Zenodo release accompanying a Communications Biology paper.",
-  "methods_description": "Continuous-wave recordings were acquired at 14.2857 Hz with 100 or 306 channels per recording, at wavelengths of 690 and 830 nm. Files were converted from SNIRF to BIDS-NIRS without filtering, resampling, or rescaling of the signals.",
+  "title": "BUNPC/2025-SCOS",
+  "description": "This dataset provides high-density, multi-channel speckle contrast optical spectroscopy (SCOS) recordings, stored in SNIRF format, from 3 participants (4 recordings). It is a BIDS-NIRS conversion of the Zenodo release accompanying a study that mapped human cerebral blood flow. It includes processed SCOS signals and raw continuous-wave intensity data at two wavelengths (690 and 830 nm), sampled at about 14.29 Hz.",
+  "methods_description": "Recordings were acquired with a high-density multi-channel SCOS/fNIRS system at 690 and 830 nm and a sampling rate of 14.2857 Hz. Participant p001 has two runs of 306 channels; p002 and p003 each have one run of 100 channels. The SNIRF files were converted to BIDS-NIRS without filtering, resampling, or rescaling of the signals.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Howard, Alexander": {
       "orcid": "0009-0001-5943-0967",
@@ -32,13 +32,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D002560"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "SNIRF"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "high-density optical imaging"
     }
   ],
   "related_identifiers": [
@@ -79,5 +81,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "d20d03db6d237724e9161c575f19f901a886da4611a0f34e346580fc80c558e4"
+  "source_hash": "7eff23b4b77c06b46d4904cdc4f5c353d0dbab28ee21e891c8a0faaa99ce308a"
 }
