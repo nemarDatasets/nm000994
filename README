@@ -62,7 +62,7 @@ Howard, Alexander. "BUNPC/2025-SCOS". https://doi.org/10.5281/ZENODO.15881287.
 ## Optode positions
 
 - Positions stored in the source files were kept as they are (dimensions seen: [2, 3]). The coordinate frame is not stated in the files, so coordsystem.json says Other.
-- Census position class: (c) 2D layout only.
+- Position class per subject (from `*_optodes.tsv` and `*_coordsystem.json`): `sub-p001` has 3-D positions (x, y and z given for all 7 sources and 17 detectors; units mm). `sub-p002` and `sub-p003` have a flat 2-D layout (x and y only, z n/a, for 7 sources and 16 detectors; no unit), which gives layout coordinates, not anatomical positions.
 
 ## Events
 
