@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BUNPC/2025-SCOS (zenodo:15881287)",
-  "description": "This dataset provides high-density, multi-channel speckle contrast optical spectroscopy (SCOS) recordings, handled as fNIRS data, from 3 participants (4 SNIRF files, about 0.13 h in total). It is a BIDS-NIRS conversion of the public Zenodo release BUNPC/2025-SCOS, which accompanies a study mapping human cerebral blood flow. The recordings include raw continuous-wave intensity and processed SCOS signals sampled at 14.29 Hz at 690 and 830 nm.",
-  "methods_description": "SCOS/fNIRS recordings were acquired at 14.2857 Hz with wavelengths of 690 and 830 nm. Recordings had 306 channels (sub-p001, two runs) or 100 channels (sub-p002 and sub-p003). Original SNIRF files were copied unchanged except for metadata tags, with no filtering or resampling. Optode positions are a 2D layout only. Stimulus events were exported from Homer3.",
+  "description": "High-density, multi-channel speckle contrast optical spectroscopy (SCOS) and fNIRS recordings from 3 participants (4 SNIRF files, about 0.13 h). The data come from the BUNPC/2025-SCOS Zenodo release, which accompanies a study mapping human cerebral blood flow. They have been converted to BIDS-NIRS format. Recordings contain raw CW intensity and processed SCOS signals at 690 and 830 nm, sampled at 14.29 Hz.",
+  "methods_description": "SNIRF recordings sampled at 14.2857 Hz at 690 and 830 nm, with 306 channels in two runs for one participant and 100 channels in single runs for two participants. Files were converted to BIDS-NIRS without filtering, resampling, or rescaling, and the conversion was verified by re-reading the output files and comparing them with the source.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -79,5 +79,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "1b81a0937f24e946e497be131ee8693784a202cb9d5df2cedae57a6a75f4dd51"
+  "source_hash": "a35736ddb1401b25fb17314f39c05fb13a8cee489832b661f2408159e6afc538"
 }
