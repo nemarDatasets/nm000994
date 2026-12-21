@@ -1,8 +1,8 @@
-# BUNPC/2025-SCOS (Howard et al., 2025)
+# BUNPC/2025-SCOS
 
 ## What this dataset is
 
-High-density multi-channel speckle contrast optical spectroscopy (SCOS) functional near-infrared spectroscopy (fNIRS) recordings from 3 participants (4 SNIRF files, 0.133 h) from the Zenodo release `BUNPC/2025-SCOS`. NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+High-density multi-channel speckle contrast optical spectroscopy (SCOS) functional near-infrared spectroscopy (fNIRS) recordings from 3 participants (4 SNIRF files, 0.133 h) from the Zenodo release `BUNPC/2025-SCOS`. BIDS-NIRS conversion of the public `BUNPC/2025-SCOS` release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 
@@ -11,7 +11,7 @@ Communications Biology 2025 - Mapping human cerebral blood flow with high-densit
 
 ## Citation and contact
 
-Howard, Alexander. "BUNPC/2025-SCOS (Howard et al., 2025)". https://doi.org/10.5281/ZENODO.15881287.
+Howard, Alexander. "BUNPC/2025-SCOS". https://doi.org/10.5281/ZENODO.15881287.
 
 ## Source
 
@@ -78,3 +78,5 @@ Howard, Alexander. "BUNPC/2025-SCOS (Howard et al., 2025)". https://doi.org/10.5
 - `sub-pXXX/nirs/`: Per-subject SNIRF fNIRS recordings (4 `.snirf` files total: 2 runs of 306 channels for `sub-p001`, 1 run of 100 channels each for `sub-p002` and `sub-p003`, all at 14.2857 Hz / 14.29 Hz) with accompanying `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
 - `code/summary.json`: Machine-readable conversion summary produced during BIDS conversion.
 - `derivatives/neuralreport/`: Automated NeuralReport quality-control summary (`README.md`, `dataset_description.json`, `report.html`, `summary.json`) generated during curation, not part of the upstream Zenodo release.
+
+Note on `DatasetType: derivative`: the converted SNIRF files include processed SCOS/fNIRS signals (SNIRF dataType 99999) alongside raw CW intensity (dataType 1) and auxiliary channels (`MISC`: 612, `NIRSCWAMPLITUDE`: 200 across all 4 runs).

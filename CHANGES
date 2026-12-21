@@ -1,3 +1,6 @@
+1.0.3	2026-12-21
+  - Set dataset_description.json Name and README H1 to exact upstream Zenodo title "BUNPC/2025-SCOS", removed personal CodeURL from GeneratedBy, set DatasetType to derivative matching processed SNIRF dataType 99999 signals, and documented auxiliary channel types in README.
+
 1.0.2	2026-12-20
   - Added official NEMAR CC-BY-4.0 LICENSE file.
   - Stated per-recording channel counts (306 and 100 channels) and 14.29 Hz rounded sampling rate in README, added File organization section covering code/summary.json and derivatives/neuralreport/, and removed internal converter tags from README and EthicsApprovals.
